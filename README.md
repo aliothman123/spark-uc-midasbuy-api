@@ -199,6 +199,12 @@ codes programmatically.
 
 ---
 
+## Keywords
+
+Midasbuy API · Midasbuy redeem API · PUBG Mobile UC API · Midasbuy code check · pubgredeemerbot API · SparkUCBot API · UC reseller API · PUBG activator · PUBG UC activator · UC activator · PUBG Mobile activator · PUBG redeem code · PUBG UC redeem code · PUBG code checker · PUBG UC checker · PUBG top up · PUBG topup · UC top up · PUBG recharge · PUBG UC bot · PUBG Telegram bot · PUBG reseller API · bulk UC redeem · Midasbuy voucher checker
+
+---
+
 ## Support
 
 - Telegram: [@sparkuc_support](https://telegram.me/sparkuc_support)

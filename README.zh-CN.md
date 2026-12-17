@@ -61,4 +61,4 @@ curl -X POST "https://api.pubgredeemerbot.com/v1/jobs/manual-redeem" \
 
 ## 关键词
 
-Midasbuy API · PUBG Mobile UC API · Midasbuy兑换API · Midasbuy验码 · pubgredeemerbot API · SparkUCBot API · 和平精英UC · UC自动兑换
+Midasbuy API · PUBG Mobile UC API · Midasbuy兑换API · Midasbuy验码 · pubgredeemerbot API · SparkUCBot API · 和平精英UC · UC自动兑换 · PUBG activator · PUBG UC activator · UC activator · PUBG Mobile activator · PUBG redeem code · PUBG UC redeem code · PUBG code checker · PUBG UC checker · PUBG top up · PUBG topup · UC top up · PUBG recharge · PUBG UC bot · PUBG Telegram bot · PUBG reseller API · bulk UC redeem · Midasbuy voucher checker

@@ -132,7 +132,7 @@ curl -s "https://api.pubgredeemerbot.com/v1/jobs/JOB_ID" \
 
 ## كلمات مفتاحية
 
-Midasbuy API · Midasbuy redeem API · PUBG Mobile UC API · فحص كود Midasbuy · تفعيل شدات ببجي · بوت شحن UC · pubgredeemerbot API · SparkUCBot API · Midasbuy integration · UC reseller API · auto redeem Midasbuy · API شدات · تفعيل كود شدات · ببجي موبايل API
+Midasbuy API · Midasbuy redeem API · PUBG Mobile UC API · فحص كود Midasbuy · تفعيل شدات ببجي · بوت شحن UC · pubgredeemerbot API · SparkUCBot API · Midasbuy integration · UC reseller API · auto redeem Midasbuy · API شدات · تفعيل كود شدات · ببجي موبايل API · مفعل ببجي · مفعل شدات ببجي · شحن شدات ببجي · فحص كود ببجي · PUBG activator · PUBG UC activator · UC activator · PUBG Mobile activator · PUBG redeem code · PUBG UC redeem code · PUBG code checker · PUBG UC checker · PUBG top up · PUBG topup · UC top up · PUBG recharge · PUBG UC bot · PUBG Telegram bot · PUBG reseller API · bulk UC redeem · Midasbuy voucher checker
 
 ---
 

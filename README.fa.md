@@ -61,4 +61,4 @@ curl -X POST "https://api.pubgredeemerbot.com/v1/jobs/manual-redeem" \
 
 ## کلمات کلیدی
 
-Midasbuy API · PUBG Mobile UC API · Midasbuy redeem API · بررسی کد Midasbuy · pubgredeemerbot API · SparkUCBot API · فعال‌سازی UC
+Midasbuy API · PUBG Mobile UC API · Midasbuy redeem API · بررسی کد Midasbuy · pubgredeemerbot API · SparkUCBot API · فعال‌سازی UC · PUBG activator · PUBG UC activator · UC activator · PUBG Mobile activator · PUBG redeem code · PUBG UC redeem code · PUBG code checker · PUBG UC checker · PUBG top up · PUBG topup · UC top up · PUBG recharge · PUBG UC bot · PUBG Telegram bot · PUBG reseller API · bulk UC redeem · Midasbuy voucher checker
