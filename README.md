@@ -1,6 +1,6 @@
 # Midasbuy API for PUBG Mobile UC — Spark UC Bot HTTP API
 
-> **Independent developer API** for Midasbuy-style PUBG Mobile UC voucher **redeem**, **code check**, **player lookup**, and **stock batch** automation.  
+> **PUBG activator.** Independent developer API for Midasbuy-style PUBG Mobile UC voucher **redeem**, **code check**, **player lookup**, and **stock batch** automation.  
 > Not affiliated with Midasbuy, Krafton, or Tencent.
 
 [![Telegram Bot](https://img.shields.io/badge/Telegram-@SparkUCBot-26A5E4?style=flat&logo=telegram&logoColor=white)](https://telegram.me/SparkUCBot)
